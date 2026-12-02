@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class BibliotecaAcmeApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(BibliotecaAcmeApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(BibliotecaAcmeApplication.class, args);
+    }
 
 }
