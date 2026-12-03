@@ -28,6 +28,7 @@ public class LivroControllerTest {
 
     @Test
     void deveRetornar200EOLivroEmprestado() throws Exception {
+
         when(bibliotecaService
                 .emprestar(1L))
                 .thenReturn(new Livro(1L, "O Pequeno Príncipe", false));
